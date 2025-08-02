@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+cd c:\direito-jogador-main\direito-jogador-main

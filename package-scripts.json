@@ -1,0 +1,40 @@
+{
+  "scripts": {
+    "setup": "Configura ambiente de desenvolvimento",
+    "dev": "Inicia servidor de desenvolvimento",
+    "build": "Gera build de produção",
+    "preview": "Visualiza build local",
+    "deploy-netlify": "Deploy no Netlify",
+    "deploy-vercel": "Deploy no Vercel",
+    "install-deps": "Instala todas as dependências",
+    "clean": "Limpa cache e node_modules"
+  },
+  "commands": {
+    "setup": {
+      "windows": "install.bat",
+      "unix": "chmod +x install.sh && ./install.sh"
+    },
+    "dev": "npm run dev",
+    "build": "npm run build",
+    "preview": "npm run preview",
+    "deploy-netlify": "npm run build && npx netlify deploy --prod --dir=dist",
+    "deploy-vercel": "npm run build && npx vercel --prod",
+    "install-deps": "npm install",
+    "clean": "rm -rf node_modules && npm cache clean --force && npm install"
+  },
+  "hosting": {
+    "recommended": [
+      "Vercel (Recomendado para React/Vite)",
+      "Netlify (Excelente para sites estáticos)",
+      "GitHub Pages (Gratuito)",
+      "Firebase Hosting"
+    ],
+    "requirements": {
+      "node": ">=18.0.0",
+      "npm": ">=8.0.0",
+      "build_command": "npm run build",
+      "output_directory": "dist",
+      "install_command": "npm install"
+    }
+  }
+}
